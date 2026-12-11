@@ -1,0 +1,17 @@
+# Python & Backend
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+
+# React & Frontend
+node_modules/
+dist/
+build/
+.env.local
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
